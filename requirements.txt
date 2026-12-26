@@ -1,0 +1,13 @@
+# Unpinned on purpose: run `pip freeze | grep -iE "torch|numpy|pandas|scikit|scipy|opencv|matplotlib|pillow|gen3"` in the Colab session you used and paste the exact versions here before release.
+torch
+torchvision
+numpy
+pandas
+scikit-learn
+scipy
+opencv-python-headless
+pillow
+matplotlib
+requests
+pypdf
+gen3          # only needed to download MIDRC images with your own MIDRC credentials
