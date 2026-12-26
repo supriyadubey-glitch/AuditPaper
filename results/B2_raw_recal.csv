@@ -1,0 +1,17 @@
+set,k,method,sens,spec,bal_acc,pred_pos
+shenzhen,0,none (logit>0),1.00,0.01,0.503 ± 0.000,1.00
+shenzhen,10,thr,0.48,0.67,0.578 ± 0.043,0.40
+shenzhen,10,platt,0.54,0.53,0.537 ± 0.060,0.50
+shenzhen,20,thr,0.43,0.76,0.596 ± 0.036,0.33
+shenzhen,20,platt,0.57,0.52,0.543 ± 0.057,0.53
+shenzhen,50,thr,0.40,0.81,0.609 ± 0.023,0.30
+shenzhen,50,platt,0.56,0.57,0.565 ± 0.046,0.49
+shenzhen,100,thr,0.39,0.84,0.616 ± 0.012,0.27
+shenzhen,100,platt,0.59,0.54,0.568 ± 0.037,0.53
+montgomery,0,none (logit>0),1.00,0.10,0.550 ± 0.000,0.94
+montgomery,10,thr,0.71,0.82,0.765 ± 0.049,0.41
+montgomery,10,platt,0.69,0.85,0.768 ± 0.054,0.38
+montgomery,20,thr,0.77,0.79,0.780 ± 0.039,0.44
+montgomery,20,platt,0.72,0.86,0.790 ± 0.036,0.38
+montgomery,50,thr,0.77,0.82,0.794 ± 0.029,0.43
+montgomery,50,platt,0.73,0.88,0.802 ± 0.032,0.38
